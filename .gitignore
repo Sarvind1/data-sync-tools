@@ -1,0 +1,86 @@
+# Environment Variables
+.env
+.env.*
+!.env.example
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Credentials and Secrets
+credentials.json
+credentials*.py
+*secret*.py
+*secret*.json
+creds.txt
+credentials*
+auth.json
+
+# Data Files
+*.xlsx
+*.xls
+*.csv
+!example*.csv
+!sample*.csv
+search_results.html
+restlet_results_*.html
+restlet_results_*.json
+*.db
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.directory
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*~
+
+# Logs
+*.log
+logs/
+
+# AWS
+.aws/
+*.pem
+*.key
